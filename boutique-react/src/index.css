@@ -11,7 +11,7 @@ body {
 }
 
 .entete {
-    background-color: #f8d7e0;
+   
     padding: 15px 20px;
     border-radius: 10px;
     margin-bottom: 20px;
@@ -75,9 +75,9 @@ button {
     cursor: pointer;
 }
 
-button:hover {
+/* button:hover {
     background-color: #d982a0;
-}
+} */
 
 .panier {
     background-color: white;
