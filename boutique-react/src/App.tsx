@@ -5,6 +5,8 @@ import { Catalogue } from "./components/Catalogue";
 import { catalogue } from "./catalogue";
 import type {LignePanier} from "./types"
 import type { Produit } from "./types";
+import { Panier } from "./components/panier";
+import { retirerDuPanier } from "./panier";
 
 import { ajouterAuPanier, nombreArticles } from "./panier";
 function App() {
@@ -13,6 +15,10 @@ function App() {
   function ajouter(produit: Produit): void {
         setPanier(ajouterAuPanier(panier, produit));
     }
+
+    function retirer(idProduit: number): void {
+    setPanier(retirerDuPanier(panier, idProduit));
+}
 return (
    <>
 <Entete nombreArticles={nombreArticles(panier)} />
@@ -21,7 +27,7 @@ return (
 <Catalogue produits={catalogue} onAjouter={ajouter} />
 </section>
 <aside className="panier">
-<h2>Mon panier</h2>
+<Panier lignes={panier} onRetirer={retirer} />
 </aside>
 </main>
 </>
