@@ -7,6 +7,7 @@ import type {LignePanier} from "./types"
 import type { Produit } from "./types";
 import { Panier } from "./components/panier";
 import { retirerDuPanier } from "./panier";
+import { BarreFiltres } from "./components/Barrefiltre";
 
 import { ajouterAuPanier, nombreArticles } from "./panier";
 function App() {
@@ -60,7 +61,6 @@ return (
         <option value="toutes">Toutes les catégories</option>
         <option value="accessoires">Accessoires</option>
         <option value="maison">Maison</option>
-        <option value="chaussure">Chaussure</option>
     </select>
 </div>
 <Catalogue produits={produitsAffiches} onAjouter={ajouter} />
